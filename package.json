@@ -1,0 +1,24 @@
+{
+  "name": "library-management-system",
+  "version": "1.0.0",
+  "description": "A modular Library Management System demonstrating ES modules, design patterns, and SOLID principles",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test src/tests/**/*.test.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": [
+    "library",
+    "management",
+    "design-patterns",
+    "es-modules",
+    "dependency-injection"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
